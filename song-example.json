@@ -1,0 +1,42 @@
+{
+   "end": 1770334962,
+   "firstLine": "Cavalerie",
+   "id": "12762148-bdc8-43be-b831-7fd5c843467d",
+   "interpreters": [
+      "Cavalerie"
+   ],
+   "links": [
+      {
+         "label": "deezer",
+         "url": "https://www.deezer.com/track/1548238822"
+      },
+      {
+         "label": "spotify",
+         "url": "https://open.spotify.com/track/5ER5enFquq0YTzrbR0THKo"
+      }
+   ],
+   "model": "Song",
+   "release": {
+      "label": "DELIVRANCE RECORDS",
+      "reference": "",
+      "title": "Hate remains",
+      "year": 2021
+   },
+   "secondLine": "Under the black flag",
+   "start": 1770334877,
+   "thirdLine": 2021,
+   "visual": {
+      "author": null,
+      "copyright": null,
+      "height": 200,
+      "id": "72995a58-f779-4871-82e8-3145cf6465a3",
+      "model": "EmbedImage",
+      "preset": "200x200",
+      "src": "https://www.radiofrance.fr/s3/cruiser-production-eu3/2022/05/72995a58-f779-4871-82e8-3145cf6465a3/200x200_rf_omm_0002393000_dnc.0127960347.jpg",
+      "srcset": "",
+      "type": "image",
+      "webpSrc": "https://www.radiofrance.fr/s3/cruiser-production-eu3/2022/05/72995a58-f779-4871-82e8-3145cf6465a3/200x200_rf_omm_0002393000_dnc.0127960347.webp",
+      "webpSrcset": "",
+      "width": 200
+   }
+}
